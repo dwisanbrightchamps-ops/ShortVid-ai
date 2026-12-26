@@ -1,0 +1,6 @@
+{
+  "name": "ShortCast AI Studio",
+  "description": "Studio pembuatan video pendek vertikal (9:16, 30-60 detik) berbasis Gemini Free Tier dengan gudang karakter, preset suara AI, dan pratinjau audio real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
